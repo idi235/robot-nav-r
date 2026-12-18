@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "robotnav: a reproducible RL benchmark for local-sensing robot navigation"
-authors:
-  - family-names: "Idriss"
-    given-names: "Idriss Abdel-Aziz"
-version: 1.0.0
-date-released: 2026-12-16
-license: MIT
